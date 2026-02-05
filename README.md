@@ -1,31 +1,31 @@
-# Desafio de Cadastro de Cartas - Super Trunfo
+# Desafio Cadastro de Cartas – Super Trunfo
 
-Este é um projeto desenvolvido como desafio da faculdade, onde foi criado um sistema de cadastro de cartas no estilo **Super Trunfo**.
+Projeto desenvolvido como desafio acadêmico da faculdade, com o objetivo de praticar **lógica de programação** e **estruturação de código**, utilizando o jogo **Super Trunfo** como base.
 
-## 🚀 Tecnologias usadas
+## 🚀 Tecnologias utilizadas
 
-- HTML
-- CSS
-- JavaScript
+- Linguagem C
+- Lógica de programação
+- Estruturas condicionais e de repetição
 
 ## 📌 Sobre o projeto
 
-Este desafio implementa:
-✔ formulário de cadastro de cartas  
-✔ geração de cartas com atributos  
-✔ lógica para marcar uma carta como "Super Trunfo"  
-✔ exibição das cartas cadastradas na tela
+Este projeto consiste na implementação de um sistema de cadastro de cartas do jogo Super Trunfo, onde:
+- Cada carta possui atributos numéricos
+- As informações das cartas são armazenadas em variáveis/estruturas
+- O programa exibe os dados cadastrados no console
 
-## 🎯 Objetivo
+## 🎯 Objetivo do desafio
 
-O objetivo principal é praticar:
-✔ manipulação de DOM com JavaScript  
-✔ lógica de validação de formulário  
-✔ estruturação de projeto simples
+O objetivo principal deste desafio foi:
+- Praticar lógica de programação
+- Trabalhar com entrada e saída de dados
+- Organizar o código de forma clara
+- Desenvolver raciocínio algorítmico
 
-## 💻 Como usar
+## ▶️ Como executar o projeto
 
-1. Clone este repositório:
+1. Clone o repositório:
 ```bash
 git clone https://github.com/Cursos-TI/desafio-cadastro-das-cartas-no-super-trunfo-NewGte
 
